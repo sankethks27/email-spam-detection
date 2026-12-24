@@ -4,11 +4,7 @@
 
 ### Email Spam Detection
 
-![Spam Detection Dashboard](screenshots/dashboard.png)
-
-### Confusion Matrix
-
-![Confusion Matrix](screenshots/confusion_matrix.png)
+![Spam Detection Dashboard](reports/email_spam_detection_overview.png)
 
 **Real email text | Python | Natural Language Processing | TF-IDF | Classification | Machine Learning**
 
