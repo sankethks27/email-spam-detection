@@ -1,4 +1,15 @@
 # Phase 21 • Project 11 — Email Spam Detection
+
+## Project Results
+
+### Email Spam Detection
+
+![Spam Detection Dashboard](screenshots/dashboard.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
 **Real email text | Python | Natural Language Processing | TF-IDF | Classification | Machine Learning**
 
 Build an offline retrospective spam classifier that prioritizes avoiding false-positive flags on legitimate email. The project uses the actual published Enron-1 email-text CSV, not generated messages or SMS data.
