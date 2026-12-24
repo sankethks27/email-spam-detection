@@ -1,0 +1,31 @@
+{
+  "source_rows": 5171,
+  "source_columns": 4,
+  "source_ham": 3672,
+  "source_spam": 1499,
+  "source_text_exact_duplicate_rows": 178,
+  "source_missing_cells": 0,
+  "retained_rows": 4672,
+  "retained_ham": 3217,
+  "retained_spam": 1455,
+  "disposition": {
+    "retained": 4672,
+    "normalized_text_duplicate": 320,
+    "exact_text_duplicate": 163,
+    "empty_after_cleaning": 16
+  },
+  "conflicting_normalized_texts": 0,
+  "near_duplicate_edges": 593,
+  "similarity_groups": 4262,
+  "multi_message_groups": 253,
+  "mixed_label_groups": 0,
+  "max_group_size": 21,
+  "development_rows": 3738,
+  "test_rows": 934,
+  "development_spam": 1164,
+  "test_spam": 291,
+  "group_overlap": 0,
+  "source_zip_sha256": "ecb669009678f66fe27a21e94c130d816c38cf9c350c5e434156dc658d3299df",
+  "source_csv_sha256": "65386c0361eb99c0be3835d6488cbb9dda2ae0575eb37d2ab543c52a2c7619cb",
+  "notes": "Actual Enron-1 email text as supplied by Kaggle; source already preprocessed. No dates/threads/senders or deployment prevalence. Approximate lexical grouping is not full thread, sender or campaign deduplication."
+}

@@ -1,0 +1,5 @@
+,raw_chars,raw_chars,raw_chars,raw_chars,raw_chars,raw_chars,clean_chars,clean_chars,clean_chars,clean_chars,clean_chars,clean_chars,word_count,word_count,word_count,word_count,word_count,word_count
+,count,mean,median,min,max,std,count,mean,median,min,max,std,count,mean,median,min,max,std
+label,,,,,,,,,,,,,,,,,,
+ham,2574,1045.5205905205905,600.0,18,16312,1283.628892424233,2574,987.2894327894328,586.0,7,16170,1198.4186116793653,2574,208.12198912198912,122.0,1,3610,258.49178665508265
+spam,1164,1291.7620274914088,591.0,19,22073,1895.3354519885352,1164,1280.9776632302405,564.0,15,21751,1892.6993251777096,1164,232.73024054982818,106.5,2,2730,327.7262023560069

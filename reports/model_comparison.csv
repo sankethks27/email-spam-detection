@@ -1,0 +1,11 @@
+model,representation,algorithm,mean_cv_ap,sd_cv_ap,mean_cv_roc_auc,selected
+"Linear SVM (word+char, C=1)",hybrid,svm,0.994977210953,0.005196844175,0.998536575362,True
+"Logistic regression (word+char, C=4)",hybrid,lr,0.993868042763,0.006234912847,0.998219309498,False
+"Linear SVM (word, C=1)",word,svm,0.992073280161,0.009761295045,0.998109190806,False
+"Logistic regression (word, C=4)",word,lr,0.990161100706,0.010351549198,0.997311332357,False
+"Logistic regression (word, C=1)",word,lr,0.986684126435,0.010855726368,0.995906061753,False
+"Multinomial NB (word, alpha=.5)",word,mnb,0.984042653272,0.003904146059,0.994047269384,False
+"Multinomial NB (word, alpha=.1)",word,mnb,0.983693921933,0.004024160936,0.993912075991,False
+"Complement NB (word+char, alpha=.2)",hybrid,cnb,0.982920455272,0.004074432033,0.993758594597,False
+"Complement NB (word, alpha=.2)",word,cnb,0.982621325181,0.004196151386,0.993578177234,False
+Prior baseline,word,prior,0.311396387690,0.000493066241,0.500000000000,False

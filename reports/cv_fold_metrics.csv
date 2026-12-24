@@ -1,0 +1,51 @@
+model,representation,algorithm,fold,train_rows,validation_rows,average_precision,roc_auc
+Prior baseline,word,prior,0,2990,748,0.311497326203,0.500000000000
+"Multinomial NB (word, alpha=.1)",word,mnb,0,2990,748,0.986553569680,0.994624776032
+"Multinomial NB (word, alpha=.5)",word,mnb,0,2990,748,0.987791642041,0.994799783324
+"Complement NB (word, alpha=.2)",word,cnb,0,2990,748,0.986331906527,0.994541439227
+"Logistic regression (word, C=1)",word,lr,0,2990,748,0.992571350711,0.996391516313
+"Logistic regression (word, C=4)",word,lr,0,2990,748,0.994584895390,0.997399891662
+"Linear SVM (word, C=1)",word,svm,0,2990,748,0.995867839062,0.998108254511
+"Complement NB (word+char, alpha=.2)",hybrid,cnb,0,2990,748,0.984885202736,0.994416434018
+"Logistic regression (word+char, C=4)",hybrid,lr,0,2990,748,0.996996725902,0.998574940623
+"Linear SVM (word+char, C=1)",hybrid,svm,0,2990,748,0.997167457638,0.998658277428
+Prior baseline,word,prior,1,2991,747,0.310575635877,0.500000000000
+"Multinomial NB (word, alpha=.1)",word,mnb,1,2991,747,0.979239352934,0.992484097757
+"Multinomial NB (word, alpha=.5)",word,mnb,1,2991,747,0.978810094561,0.992325075326
+"Complement NB (word, alpha=.2)",word,cnb,1,2991,747,0.977464435588,0.991898225644
+"Logistic regression (word, C=1)",word,lr,1,2991,747,0.988476665452,0.995497154335
+"Logistic regression (word, C=4)",word,lr,1,2991,747,0.992753019269,0.997221292266
+"Linear SVM (word, C=1)",word,svm,1,2991,747,0.995522524362,0.998242383663
+"Complement NB (word+char, alpha=.2)",hybrid,cnb,1,2991,747,0.979805045507,0.992651489789
+"Logistic regression (word+char, C=4)",hybrid,lr,1,2991,747,0.996136986280,0.998560428524
+"Linear SVM (word+char, C=1)",hybrid,svm,1,2991,747,0.997567772489,0.999054235018
+Prior baseline,word,prior,2,2990,748,0.311497326203,0.500000000000
+"Multinomial NB (word, alpha=.1)",word,mnb,2,2990,748,0.986634924210,0.994808117005
+"Multinomial NB (word, alpha=.5)",word,mnb,2,2990,748,0.986977990504,0.994808117005
+"Complement NB (word, alpha=.2)",word,cnb,2,2990,748,0.985619549656,0.994391432976
+"Logistic regression (word, C=1)",word,lr,2,2990,748,0.967771170139,0.993866411100
+"Logistic regression (word, C=4)",word,lr,2,2990,748,0.972189230377,0.995516479853
+"Linear SVM (word, C=1)",word,svm,2,2990,748,0.975009139787,0.996591524647
+"Complement NB (word+char, alpha=.2)",hybrid,cnb,2,2990,748,0.986186983150,0.994791449644
+"Logistic regression (word+char, C=4)",hybrid,lr,2,2990,748,0.983423912713,0.996899870828
+"Linear SVM (word+char, C=1)",hybrid,svm,2,2990,748,0.986384915632,0.997399891662
+Prior baseline,word,prior,3,2991,747,0.311914323963,0.500000000000
+"Multinomial NB (word, alpha=.1)",word,mnb,3,2991,747,0.979333114258,0.992568594379
+"Multinomial NB (word, alpha=.5)",word,mnb,3,2991,747,0.981095866707,0.993403583774
+"Complement NB (word, alpha=.2)",word,cnb,3,2991,747,0.978692967216,0.992443345970
+"Logistic regression (word, C=1)",word,lr,3,2991,747,0.989778586372,0.995958651325
+"Logistic regression (word, C=4)",word,lr,3,2991,747,0.992530846111,0.996985688282
+"Linear SVM (word, C=1)",word,svm,3,2991,747,0.994205755309,0.997712129056
+"Complement NB (word+char, alpha=.2)",hybrid,cnb,3,2991,747,0.977394339015,0.991833803711
+"Logistic regression (word+char, C=4)",hybrid,lr,3,2991,747,0.993329731203,0.997302984252
+"Linear SVM (word+char, C=1)",hybrid,svm,3,2991,747,0.994105427538,0.997720478950
+Prior baseline,word,prior,4,2990,748,0.311497326203,0.500000000000
+"Multinomial NB (word, alpha=.1)",word,mnb,4,2990,748,0.986708648585,0.995074794783
+"Multinomial NB (word, alpha=.5)",word,mnb,4,2990,748,0.985537672547,0.994899787491
+"Complement NB (word, alpha=.2)",word,cnb,4,2990,748,0.984997766917,0.994616442352
+"Logistic regression (word, C=1)",word,lr,4,2990,748,0.994822859501,0.997816575691
+"Logistic regression (word, C=4)",word,lr,4,2990,748,0.998747512385,0.999433309721
+"Linear SVM (word, C=1)",word,svm,4,2990,748,0.999761142287,0.999891662153
+"Complement NB (word+char, alpha=.2)",hybrid,cnb,4,2990,748,0.986330705953,0.995099795825
+"Logistic regression (word+char, C=4)",hybrid,lr,4,2990,748,0.999452857720,0.999758323263
+"Linear SVM (word+char, C=1)",hybrid,svm,4,2990,748,0.999660481466,0.999849993750

@@ -1,0 +1,93 @@
+{
+  "selected_model": "Linear SVM (word+char, C=1)",
+  "algorithm": "svm",
+  "representation": "hybrid",
+  "parameters": {
+    "C": 1
+  },
+  "feature_count": 60000,
+  "mean_cv_average_precision": 0.9949772109526835,
+  "sd_cv_average_precision": 0.005196844174910775,
+  "selection_rule": "highest mean 5-fold grouped development AP; alphabetical tie-break",
+  "precision_target": 0.98,
+  "oof_precision_constraint_met": true,
+  "selected_threshold": 0.07838378045736738,
+  "default_threshold": 0.0,
+  "threshold_rule": "maximize pooled OOF recall subject to precision >= .98; tie higher precision, then higher threshold; fallback max F1 if no feasible threshold",
+  "score_type": "raw signed SVM decision margin (not probability)",
+  "development_rows": 3738,
+  "test_rows": 934,
+  "test_spam": 291,
+  "test_spam_share": 0.31156316916488225,
+  "oof_tuned": {
+    "threshold": 0.07838378045736738,
+    "accuracy": 0.9868913857677902,
+    "balanced_accuracy": 0.9843638606525205,
+    "precision": 0.9801894918173988,
+    "recall": 0.9776632302405498,
+    "f1": 0.9789247311827957,
+    "specificity": 0.991064491064491,
+    "fpr": 0.008935508935508936,
+    "tn": 2551,
+    "fp": 23,
+    "fn": 26,
+    "tp": 1138,
+    "flagged": 1161
+  },
+  "test_scores": {
+    "average_precision": 0.9979673728818876,
+    "roc_auc": 0.999011292641345
+  },
+  "baseline_test_scores": {
+    "average_precision": 0.31156316916488225,
+    "roc_auc": 0.5
+  },
+  "test_decisions": {
+    "selected_tuned": {
+      "threshold": 0.07838378045736738,
+      "accuracy": 0.9850107066381156,
+      "balanced_accuracy": 0.9778262333456254,
+      "precision": 0.9928825622775801,
+      "recall": 0.9587628865979382,
+      "f1": 0.9755244755244755,
+      "specificity": 0.9968895800933126,
+      "fpr": 0.003110419906687403,
+      "tn": 641,
+      "fp": 2,
+      "fn": 12,
+      "tp": 279,
+      "flagged": 281
+    },
+    "selected_default": {
+      "threshold": 0.0,
+      "accuracy": 0.987152034261242,
+      "balanced_accuracy": 0.9831438756259586,
+      "precision": 0.9860627177700348,
+      "recall": 0.9725085910652921,
+      "f1": 0.9792387543252595,
+      "specificity": 0.9937791601866252,
+      "fpr": 0.006220839813374806,
+      "tn": 639,
+      "fp": 4,
+      "fn": 8,
+      "tp": 283,
+      "flagged": 287
+    },
+    "majority_baseline": {
+      "threshold": 0.5,
+      "accuracy": 0.6884368308351178,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "tn": 643,
+      "fp": 0,
+      "fn": 291,
+      "tp": 0,
+      "flagged": 0
+    }
+  },
+  "limitations": "Historical Enron-1 subset; preprocessed text, incomplete metadata and temporal/identity/near-duplicate isolation; no modern external or adversarial validation. Threshold only illustrative. Do not automatically delete or send emails; use a review/quarantine workflow in a future separately validated system."
+}

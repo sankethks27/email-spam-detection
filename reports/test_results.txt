@@ -1,0 +1,15 @@
+test_01_original_source (test_project.ProjectTests.test_01_original_source) ... ok
+test_02_normalization_and_lineage (test_project.ProjectTests.test_02_normalization_and_lineage) ... ok
+test_03_duplicate_aware_groups_and_splits (test_project.ProjectTests.test_03_duplicate_aware_groups_and_splits) ... ok
+test_04_grouped_validation_selection (test_project.ProjectTests.test_04_grouped_validation_selection) ... ok
+test_05_oof_threshold (test_project.ProjectTests.test_05_oof_threshold) ... ok
+test_06_holdout_metrics (test_project.ProjectTests.test_06_holdout_metrics) ... ok
+test_07_model_vocabulary_and_full_saved_scores (test_project.ProjectTests.test_07_model_vocabulary_and_full_saved_scores) ... ok
+test_08_real_examples_and_invalid_input (test_project.ProjectTests.test_08_real_examples_and_invalid_input) ... ok
+test_09_error_slice_report_reconciliation (test_project.ProjectTests.test_09_error_slice_report_reconciliation) ... ok
+test_10_executed_notebook_and_figures (test_project.ProjectTests.test_10_executed_notebook_and_figures) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.359s
+
+OK

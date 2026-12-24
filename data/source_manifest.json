@@ -1,0 +1,17 @@
+{
+  "dataset": "Spam Mails Dataset (Enron-1 CSV)",
+  "publisher": "Venkatesh Garnepudi (venky73)",
+  "dataset_url": "https://www.kaggle.com/datasets/venky73/spam-mails-dataset",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/venky73/spam-mails-dataset",
+  "license_as_listed": "CC0 1.0 (mirror listing); original email authors may retain rights",
+  "license_evidence": "https://huggingface.co/datasets/haoxianc/venky73_spam-mails-dataset",
+  "original_research": "Metsis, V., Androutsopoulos, I., Paliouras, G. (2006). Spam Filtering with Naive Bayes - Which Naive Bayes? CEAS 2006.",
+  "original_readme": "https://www2.aueb.gr/users/ion/data/enron-spam/readme.txt",
+  "archive_sha256": "ecb669009678f66fe27a21e94c130d816c38cf9c350c5e434156dc658d3299df",
+  "csv_sha256": "65386c0361eb99c0be3835d6488cbb9dda2ae0575eb37d2ab543c52a2c7619cb",
+  "source_file": "original/spam_ham_dataset.csv",
+  "archive": "original/spam-mails-dataset.zip",
+  "original_rows": 5171,
+  "transformations": "Original archive and CSV unchanged. Reproducible local normalization, duplicate and conflict handling, similarity grouping, fixed split and downstream analysis. No synthetic records.",
+  "warning": "Historical real messages may contain personal information, offensive content, and malicious links. Treat as inert text; do not click, contact, transmit or test in a live mail system."
+}

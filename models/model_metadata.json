@@ -1,0 +1,18 @@
+{
+  "artifact": "spam_tfidf_pipeline.joblib",
+  "sha256": "d0e231638d9431b31f27b7838d71d773ca4437ecb86c4e1fac8ebc4bbb17f39d",
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.3.5",
+  "raw_input": "text (plain inert email text)",
+  "selected_model": "Linear SVM (word+char, C=1)",
+  "score_type": "raw signed SVM decision margin (not probability)",
+  "threshold": 0.07838378045736738,
+  "default_threshold": 0.0,
+  "positive_label": 1,
+  "labels": {
+    "0": "ham",
+    "1": "spam"
+  },
+  "feature_count": 60000,
+  "warning": "Trusted joblib only. No network access, live mail, links, deletion or execution of message contents."
+}

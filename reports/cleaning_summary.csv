@@ -1,0 +1,5 @@
+disposition,ham,spam
+empty_after_cleaning,0,16
+exact_text_duplicate,141,22
+normalized_text_duplicate,314,6
+retained,3217,1455
