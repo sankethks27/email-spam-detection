@@ -6,6 +6,10 @@
 
 ![Spam Detection Dashboard](reports/email_spam_detection_overview.png)
 
+## Streamlit Live Application
+
+https://sanketh-email-spam-detection.streamlit.app/
+
 **Real email text | Python | Natural Language Processing | TF-IDF | Classification | Machine Learning**
 
 Build an offline retrospective spam classifier that prioritizes avoiding false-positive flags on legitimate email. The project uses the actual published Enron-1 email-text CSV, not generated messages or SMS data.
